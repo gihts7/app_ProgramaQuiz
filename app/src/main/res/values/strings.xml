@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="voltar">Voltar</string>
+    <string name="jogar">☆Jogar☆</string>
+    <string name="sair">Sair</string>
+    <string name="InfosJogo">Para jogar ProgramaQuiz você pode escolher perguntas de nível fácil, médio e difícil, todas relacionadas a programação. Cada nível terão 10 perguntas objetivas com 4 opções de respostas, para escolher apenas uma. No alto da tela terá um contador de perguntas respondidas para você acompanhar seu progresso. Ao terminar o jogo você poderá ver a quantidade de acertos que teve!</string>
+    <string name="confirmar_resposta">Confirmar resposta</string>
+    <string name="selecione_alternativa">Selecione uma alternativa antes de confirmar</string>
+    <string name="reiniciar_jogo">Reiniciar jogo</string>
+    <string name="deseja_reiniciar">Deseja reiniciar o jogo?</string>
+    <string name="sim">Sim</string>
+    <string name="nao">Não</string>
+    <string name="mensagem_baixo">Você pode melhorar!</string>
+    <string name="mensagem_medio">Você foi bem!</string>
+    <string name="mensagem_alto">Você foi muito bem!</string>
+</resources>
